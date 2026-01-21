@@ -1,0 +1,13 @@
+[project]
+name = "my-project"
+version = "0.1.0"
+description = "job task"
+requires-python = ">=3.8"
+dependencies = [
+    "Django==4.2.7",
+    "djangorestframework>=3.14.0",
+    "psycopg2-binary>=2.9.9",
+    "python-decouple>=3.8",
+    "gunicorn>=21.2.0",
+    "django-cors-headers>=4.3.0",
+]
